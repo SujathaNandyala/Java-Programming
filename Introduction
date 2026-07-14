@@ -1,0 +1,27 @@
+Java :- 
+high-level, object-oriented, platform-independent, programming langugae developed by Sun Microsystems(now owned by Oracle).
+Features of java:--
+
+->Simple=Vey Straightforward and easy to learn, removes complex features like pointers and multiple inheritance
+->Object-oriented=pure object-oriented language
+->plantform-independent("write once, Run Anywhere") becoz Java Virtual Machine(JVM) -->compiler to bytecode(it can be run any platform)
+->Secure & Robust= reliable programming language becoz  it can find errors early while writing the code  and also while running the program
+->Portable= converted into bytecode
+->Multithreaded= multiple threads to run at the same time 
+->Scalable=handle small and large -scale applications
+
+JDK(Java Development Kit)= used develop java program
+JRE(Java Runtime Enviornment)= used to run program
+JVM(java Virtual Machine)= executes java byte code
+
+relationship:- JDK->JRE->JVM
+
+JAVA PROGRAM STRUCTURE::--
+
+public class HelloWorld(file name.java) {
+public static void main(String args[]) { ##main method
+System.out.println("Hello, World!")
+ }
+}
+ How it Works:---
+ Java Program (.java) -> Java Compiler (javac) -> Bytecode(.class) -> JVM (java virtual machine)->Output
