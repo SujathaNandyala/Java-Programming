@@ -1,0 +1,270 @@
+CONDITIONAL STATEMENTS
+
+Conditional statements are used to make decisions based on whether a
+condition is true or false.
+
+1.if Statement 
+
+Syntax:
+ if (condition) 
+ { 
+   // statement 
+ }
+
+Example 1:
+
+public class Main {
+    public static void main(String[] args) {
+        int age = 20;
+
+        if (age >= 18) {
+            System.out.println("Eligible to vote");
+        }
+    }
+}
+
+Example 2:
+
+public class Main {
+    public static void main(String[] args) {
+        int n = 8;
+
+        if (n % 2 == 0) {
+            System.out.println("Even number");
+        }
+    }
+}
+
+
+2.if-else Statement
+
+Syntax: 
+
+if (condition) {
+     // statement1 
+} else { 
+     // statement2 
+}
+
+Example 1:
+
+public class Main {
+    public static void main(String[] args) {
+        int age = 20;
+
+        if (age >= 18) {
+            System.out.println("Eligible to vote");
+        } else {
+            System.out.println("Not Eligible to vote");
+        }
+    }
+}
+
+
+Example 2: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int n = 7;
+
+        if (n % 2 == 0) {
+            System.out.println("Even Number");
+        } else {
+            System.out.println("Odd Number");
+        }
+
+    }
+}
+
+3.if-else-if Ladder
+
+Syntax: 
+if (condition1)
+ {
+   // statements
+ } else if (condition2) { 
+   // statements 
+ } else { 
+   // statements
+ }
+
+Example 1: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int marks = 85;
+
+        if (marks >= 90) {
+            System.out.println("Grade A");
+        } else if (marks >= 75) {
+            System.out.println("Grade B");
+        } else if (marks >= 60) {
+            System.out.println("Grade C");
+        } else {
+            System.out.println("Fail");
+        }
+
+    }
+}
+
+
+Example 2: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int age = 22;
+
+        if (age < 13) {
+            System.out.println("Child");
+        } else if (age < 20) {
+            System.out.println("Teenager");
+        } else if (age < 60) {
+            System.out.println("Adult");
+        } else {
+            System.out.println("Senior Citizen");
+        }
+
+    }
+}
+
+
+Example 3: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int temperature = 35;
+
+        if (temperature >= 40) {
+            System.out.println("Very Hot");
+        } else if (temperature >= 30) {
+            System.out.println("Hot");
+        } else if (temperature >= 20) {
+            System.out.println("Pleasant");
+        } else {
+            System.out.println("Cold");
+        }
+
+    }
+}
+
+
+4.Nested if Statement
+
+Syntax:
+ if (condition1) { 
+      if (condition2) { 
+             // statements 
+      }
+ }
+
+Example 1:
+
+public class Main {
+    public static void main(String[] args) {
+
+        int age = 22;
+        boolean citizen = true;
+
+        if (age >= 18) {
+            if (citizen) {
+                System.out.println("Eligible to vote");
+            } else {
+                System.out.println("Not Eligible to vote");
+            }
+        }
+
+    }
+}
+
+
+Example 2:
+
+public class Main {
+    public static void main(String[] args) {
+
+        int marks = 92;
+        int attendance = 85;
+
+        if (marks >= 90) {
+            if (attendance >= 75) {
+                System.out.println("Eligible for Scholarship");
+            } else {
+                System.out.println("Attendance is Low");
+            }
+        } else {
+            System.out.println("Not Eligible for Scholarship");
+        }
+
+    }
+}
+
+
+Example 3: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int balance = 10000;
+        int amount = 3000;
+
+        if (balance >= amount) {
+            if (amount <= 5000) {
+                System.out.println("Transaction Successful");
+            } else {
+                System.out.println("Withdrawal Limit Exceeded");
+            }
+        } else {
+            System.out.println("Insufficient Balance");
+        }
+
+    }
+}
+
+
+5.Ternary Operator (Short-hand if-else)
+
+Syntax: 
+
+        condition ? value_if_true : value_if_false;
+
+
+
+Example 1:
+
+public class Main {
+    public static void main(String[] args) {
+
+        int age = 18;
+
+        System.out.println(age >= 18 ? "Eligible to vote" : "Not eligible to vote");
+
+    }
+}
+
+Example 2: 
+
+public class Main {
+    public static void main(String[] args) {
+
+        int marks = 70;
+
+        System.out.println(marks >= 35 ? "Pass" : "Fail");
+
+    }
+}
+
+Example 3:
+
+public class Main {
+    public static void main(String[] args) {
+
+        int temp = 45;
+
+        System.out.println(temp >= 35 ? "Hot" : "Cool");
+
+    }
+}
